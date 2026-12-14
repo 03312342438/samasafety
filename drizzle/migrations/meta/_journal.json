@@ -78,6 +78,13 @@
       "when": 1792418127883,
       "tag": "0010_callout_free_text_quotation_number",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797253986448,
+      "tag": "0011_restrict_callout_and_contract_access",
+      "breakpoints": true
     }
   ]
 }
